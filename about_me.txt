@@ -1,1 +1,3 @@
-I am Eke Ruth, a Nigerian, leaving in Los Angelo
+I am Eke Ruth, a Nigerian, leaving in Los Angelo.
+I am a Data Science Student at GoMyCode Yaba, currently learning Git & Github. I will be learning SQL in the coming days.
+
